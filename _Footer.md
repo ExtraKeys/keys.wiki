@@ -1,1 +1,1 @@
-**Documentation Root Directory*(* (This Repo)](https://github.com/ExtraKeys/keys/docs)
+[**Documentation Root Directory** (This Repo)](https://github.com/ExtraKeys/keys/docs)
